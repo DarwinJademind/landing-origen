@@ -1,10 +1,10 @@
 {
   "site": {
-    "brand": "Valois Clothing",
+    "brand": "SMH Store",
     "tagline": "Básicos que combinan con todo.",
     "logo": {
       "src": "./assets/img/logo.png",
-      "alt": "Valois Clothing"
+      "alt": "SMH Store"
     },
     "year": 2026
   },
@@ -13,7 +13,7 @@
     "display": "322 858 8954",
     "greeting": "¡Hola! 👋 Vengo de la página web y quiero información sobre:",
     "closing": "¿Me confirman precio, tallas y disponibilidad?",
-    "fallbackProduct": "los productos de Valois Clothing"
+    "fallbackProduct": "los productos de SMH Store"
   },
   "nav": {
     "links": [
@@ -412,7 +412,7 @@
       }
     ],
     "legal": [
-      "© {year} Valois Clothing Todos los derechos reservados."
+      "© {year} SMH Store Todos los derechos reservados."
     ]
   },
   "fab": {

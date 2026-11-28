@@ -1,4 +1,4 @@
-# Valois Clothing — landing page
+# SMH Store — landing page
 
 Landing de una sola página para la Blusa Elegancia, el Vestido Navia y el pantalón, con la estructura
 tomada de `https://emsa.solucionem.com/` y **todo el contenido en un solo JSON**:
