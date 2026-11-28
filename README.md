@@ -139,8 +139,9 @@ salen a 900×1125 px (4:5), que es la proporción del marco de la galería:
 | `blusa-1/-2/-3.jpg` | recortes de `Blusa.png` |
 | `vestido-1/-2/-3.jpg` | recortes de `Vestido.png` |
 | `pantalon-1/-2/-3.jpg` | recortes de `Pantalon.png` |
-| `logo.png` | wordmark de `Logo.png`, con el blanco convertido en transparencia |
-| `logo.jpg` | el mismo logo sobre crema, para favicon y `og:image` |
+| `logo.png` | logo de `Logo minimalista de bolsa SMH Store.png`, con el blanco convertido en transparencia (`tools/build-logo.ps1`) |
+| `logo.jpg` | el mismo logo sobre blanco a 1200×630, para `og:image` |
+| `icon.png` | solo la bolsa, 256×256, para favicon |
 
 Para reemplazarlas por fotos propias basta con sobrescribir el archivo, o apuntar
 el `src` del JSON a otro nombre. En el JSON cada foto es

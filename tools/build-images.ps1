@@ -104,8 +104,8 @@ Export-Flyer "Blusa.png" "flyer-blusa"
 Export-Flyer "Vestido.png" "flyer-vestido"
 Export-Flyer "Pantalon.png" "flyer-pantalon"
 
-# El logo (assets/img/logo.png, logo.jpg, icon.png) se genera a partir de Logo.jpg
-# en la raíz y ya no se toca desde este script.
+# El logo (assets/img/logo.png, logo.jpg, icon.png) se genera con tools/build-logo.ps1 a partir de
+# "Logo minimalista de bolsa SMH Store.png" en la raíz.
 
 ""
 "Listo. " + (Get-ChildItem $out).Count + " archivos en assets\img."
