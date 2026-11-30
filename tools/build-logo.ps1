@@ -1,7 +1,7 @@
 # Genera los logos de la página a partir del logo original en la raíz:
 #   assets/img/logo.png  logo completo recortado, con el blanco convertido en transparencia
 #   assets/img/logo.jpg  logo sobre blanco a 1200x630, para og:image
-#   assets/img/icon.png  solo la bolsa, 256x256, para favicon / apple-touch-icon
+#   assets/img/icon.png  solo la "O" con el brote, 256x256, para favicon / apple-touch-icon
 # Uso:  powershell -ExecutionPolicy Bypass -File tools\build-logo.ps1
 
 $ErrorActionPreference = 'Stop'
@@ -65,8 +65,8 @@ function Save-Jpeg($bmp, $path, $q) {
 
 $full = [LogoTools]::Bounds($src, ([System.Drawing.Rectangle]::new(0, 0, $src.Width, $src.Height)))
 $full.Inflate(6, 6); $full.Intersect(([System.Drawing.Rectangle]::new(0, 0, $src.Width, $src.Height)))
-# La bolsa (con el arco) ocupa la parte de arriba, antes del texto "SMH Store".
-$bag = [LogoTools]::Bounds($src, ([System.Drawing.Rectangle]::new(0, 0, $src.Width, [int]($src.Height * 0.63))))
+# La "O" con el brote ocupa la franja izquierda, antes de "rigen" y de "tienda".
+$bag = [LogoTools]::Bounds($src, ([System.Drawing.Rectangle]::new(0, 0, [int]($src.Width * 0.335), $src.Height)))
 
 # logo.png: transparente, 1200 px de ancho
 $w = 1200; $h = [int]($full.Height * $w / $full.Width)
@@ -84,7 +84,7 @@ Save-Jpeg $c (Join-Path $out 'logo.jpg') 90
 "logo.jpg  1200x630"
 $g.Dispose(); $c.Dispose()
 
-# icon.png: la bolsa, 256x256 sobre blanco
+# icon.png: la "O" con el brote, 256x256 sobre blanco
 $c, $g = New-Canvas 256 256 ([System.Drawing.Color]::White)
 Draw-Fit $g $src $bag 14 14 228 228
 $c.Save((Join-Path $out 'icon.png'), [System.Drawing.Imaging.ImageFormat]::Png)
